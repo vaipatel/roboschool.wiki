@@ -1,7 +1,4 @@
-VS2015 Build
-============
-Gameplan
---------
+## Gameplan
 ### Bullet
 
 1. **Instead of `cmake`, `make -j4`**
