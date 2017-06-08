@@ -21,8 +21,7 @@
    * Create a CMakeLists.txt inside the cpp-household folder that will look for our dependencies and be used to generate our VS2015 sln. This is boring but doable and I think it's the right approach. Conditioning everything on the platform to be able to generate Makefiles for nix is more boring but also doable and probably the righter approach.
    * Fix up compile issues (duh). Most difficult would be resolving the lack of native support for OpenGL extension functions on Windows. Might be worth it to let a rendering engine handle the viewer.
 
-Problems when building cpp_household.pyd
-----------------------------------------
+## Problems when building cpp_household.pyd
 
 | Problem        |       Desc  | Related files  |
 |:-------------:|:-------------|:-----|
